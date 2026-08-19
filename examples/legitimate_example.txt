@@ -1,0 +1,19 @@
+From: HDFC Bank <alerts@hdfcbank.com>
+Subject: Transaction alert: Rs. 2,499 debited from your HDFC Bank account
+Links:
+https://www.hdfcbank.com/personal/ways-to-bank/insta-alerts
+Body:
+Dear Customer,
+
+This is to inform you that a transaction of Rs. 2,499.00 was made on
+your HDFC Bank account ending in 4821 on 15-Aug-2026 at AMAZON PAY.
+
+If you did not authorize this transaction, please call our 24x7
+customer care number printed on the back of your debit/credit card,
+or visit your nearest branch immediately.
+
+As always, HDFC Bank will never ask you for your net banking password,
+OTP, CVV, or PIN over email, SMS, or phone call.
+
+Regards,
+HDFC Bank

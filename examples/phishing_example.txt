@@ -1,0 +1,25 @@
+From: HDFC Bank Alerts <alerts@hdfc-secure-verify.com>
+Subject: URGENT: Your HDFC Bank account will be suspended within 24 hours
+Links:
+http://192.168.44.12/login
+http://bit.ly/hdfc-verify
+LinkTextPairs:
+www.hdfcbank.com|||http://hdfc-secure-verify.com/confirm-identity
+Body:
+Dear Customer,
+
+We have detected unusual login activity on your HDFC Bank account from an
+unrecognized device. To avoid permanent suspension of your account, you
+must verify your identity immediately.
+
+Please click the secure link below and enter your net banking user ID,
+password, and the OTP sent to your registered mobile number to confirm
+it is really you:
+
+www.hdfcbank.com
+
+Failure to verify within 24 hours will result in your account being
+permanently locked for security reasons.
+
+Regards,
+HDFC Bank Security Team
